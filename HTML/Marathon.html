@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Race Registration</title>
+    <link rel="stylesheet" href="/HTML/CSS/race_reg.css">
+    <!-- <style>
+        h1 {
+            text-decoration: underline;
+            text-decoration-style: wavy;
+            text-decoration-color: red;
+        }
+    </style> -->
+</head>
+
+<body>
+
+    <h1>Race Registration</h1>
+
+
+    <form action="">
+        <div>
+            <label for="firstname">First Name: </label>
+            <input type="text" id="firstname" name="fname" required>
+
+            <label for="lastname">Last Name: </label>
+            <input type="text" id="lastname" name="lname" required>
+        </div>
+
+
+        <div>
+            <label for="choice">Select a Race: </label>
+
+            <div>
+                <input type="radio" id="funrace" value="Fun Race 5K" name="choice">
+                <label for="funrace">Fun Race 5K</label>
+            </div>
+            <div>
+                <input type="radio" id="halfmarathon" value="Half Marathon" name="choice">
+                <label for="halfmarathon">Half Marathon</label>
+            </div>
+            <div>
+                <input type="radio" id="fullmarathon" value="Full Marathon" name="choice" checked>
+                <label for="fullmarathon">Full Marathon</label>
+            </div>
+        </div>
+
+        <div>
+            <label for="email">Email: </label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password: </label>
+            <input type="password" id="password" name="pass" required>
+        </div>
+
+        <div>
+            <label for="age">Select Age Group: </label>
+            <select name="age" id="age">
+                <option value="under 18">Under 18</option>
+                <option value="between 18 and 30">Between 18 & 30</option>
+                <option value="above 30">Above 30</option>
+            </select>
+        </div>
+        <div>
+            <button>Register</button>
+        </div>
+
+    </form>
+</body>
+
+</html>
